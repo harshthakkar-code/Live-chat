@@ -1,0 +1,20 @@
+{
+  "name": "liveu-support",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "db:push": "turbo db:push",
+    "db:seed": "turbo db:seed",
+    "db:generate": "turbo db:generate",
+    "lint": "turbo lint"
+  },
+  "packageManager": "npm@11.11.0",
+  "devDependencies": {
+    "turbo": "^2"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "@liveu/shared",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "dependencies": {
+    "@liveu/api": "*"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "hono": "^4.7.0"
+  }
+}
